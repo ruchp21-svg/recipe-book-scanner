@@ -1,0 +1,26 @@
+========================================
+📚 REPLIT SETUP - QUICK REFERENCE
+========================================
+
+FILES TO UPLOAD:
+✅ app.py
+✅ requirements.txt  
+✅ Oyster Mushroom recipe book_20250909_201355_0000.pdf
+
+STEPS:
+1. Go to https://replit.com
+2. Create new Python project
+3. Upload the 3 files above
+4. Click "Run"
+5. Copy the public URL
+6. Share QR code with friend!
+
+EXPECTED RESULT:
+🌐 URL: https://ebook-qr-scanner.replit.dev
+📱 QR Code: Auto-generated on homepage
+✅ Friend can scan & open ebook from anywhere!
+
+TIME: ~5 minutes setup
+COST: FREE forever
+
+========================================
